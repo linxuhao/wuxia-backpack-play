@@ -10,7 +10,7 @@
     "index.html": "75c35cb23ebdc60ccf5ecab2946c93fd73c01e8b7c0dd477203aa8aabda5a1ac",
     "index.icon.png": "c3f76fd22eff647db8810e662b3b7a05f8f3a0bd182b78661392d6b684068407",
     "index.js": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
-    "index.pck": "582965c0d84ffd3b7f0ee3bf072674101ba29eb6fe0926a6ac9bba84f6eed3e6",
+    "index.pck": "b8d44c3601a25bf4e0870edc3df43d541900fdd06b614937ba1b6a4295087535",
     "index.png": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
     "index.wasm": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
   },
@@ -22,11 +22,11 @@
   "pck": {
     "bytes": 21872112,
     "name": "index.pck",
-    "sha256": "582965c0d84ffd3b7f0ee3bf072674101ba29eb6fe0926a6ac9bba84f6eed3e6"
+    "sha256": "b8d44c3601a25bf4e0870edc3df43d541900fdd06b614937ba1b6a4295087535"
   },
   "product": "武虾，背包江湖",
   "schema": 1,
-  "source_commit": "25f779b830dc18ac2844d555f9b9e0b5d956a1fa",
-  "source_digest": "4a851afbc23a3a2a1da28e1597e3f8488efdff1f91f278c63e59d321aa34cd4f",
+  "source_commit": "f239fae6a6df2c33c338c9b709709753cd148121",
+  "source_digest": "ebc7ecc936a86da4b7da5c22029c60c0209361bb741dd709f355979b3f7269ea",
   "source_repo": "linxuhao/wuxia-backpack"
 }
