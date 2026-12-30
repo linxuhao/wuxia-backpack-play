@@ -3,14 +3,14 @@
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "LICENSE_OFL.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-    "README.md": "0922b98a8129d09300276a0bbdc4e868e678c8c8ab4c298c9bc4e971773c987f",
+    "README.md": "e3979f1f11ea9a1e7b229ea24ac81cef17e20c55b93f7ac963a452b293169553",
     "index.apple-touch-icon.png": "7b8c92da0227caab46b05750824b71b7cc9e21ae255a9b61725fc73c535ce9a3",
     "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
     "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
-    "index.html": "bcd4dbf7a39b27fb7bb46b3e846c9834f9eb26c4094f68c3c10fef891e11789c",
+    "index.html": "75c35cb23ebdc60ccf5ecab2946c93fd73c01e8b7c0dd477203aa8aabda5a1ac",
     "index.icon.png": "c3f76fd22eff647db8810e662b3b7a05f8f3a0bd182b78661392d6b684068407",
     "index.js": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
-    "index.pck": "b6dcd3e63675b4418a22a1e9e314578481159b92b1de0f122abbb3b03191fa9b",
+    "index.pck": "582965c0d84ffd3b7f0ee3bf072674101ba29eb6fe0926a6ac9bba84f6eed3e6",
     "index.png": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
     "index.wasm": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
   },
@@ -20,13 +20,13 @@
     "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
   },
   "pck": {
-    "bytes": 22497936,
+    "bytes": 21872112,
     "name": "index.pck",
-    "sha256": "b6dcd3e63675b4418a22a1e9e314578481159b92b1de0f122abbb3b03191fa9b"
+    "sha256": "582965c0d84ffd3b7f0ee3bf072674101ba29eb6fe0926a6ac9bba84f6eed3e6"
   },
   "product": "武虾，背包江湖",
   "schema": 1,
-  "source_commit": "84d41b4b247f4fba89cc68de0dee78d86aa5ac54",
-  "source_digest": "8a12b45cae4680780f11e1a544a2afc5e3a4ecfd59a2b8e6507ba51066cc070e",
+  "source_commit": "25f779b830dc18ac2844d555f9b9e0b5d956a1fa",
+  "source_digest": "4a851afbc23a3a2a1da28e1597e3f8488efdff1f91f278c63e59d321aa34cd4f",
   "source_repo": "linxuhao/wuxia-backpack"
 }
