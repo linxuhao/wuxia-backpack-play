@@ -27,7 +27,7 @@
 ## 许可与致谢
 
 - 游戏引擎：Godot Engine 4.7.2，MIT License（<https://godotengine.org>）。
-- 字体：Noto Sans SC，SIL Open Font License 1.1；许可全文随包提供于 `LICENSE_OFL.txt`。
+- 字体：Noto Sans SC、LXGW WenKai（标题楷体子集 title-kai.ttf）、Zhi Mang Xing（行书点缀子集 accent-xing.ttf），均为 SIL Open Font License 1.1；三款字体的许可全文与版权声明合并随包提供于 `LICENSE_OFL.txt`。
 - 已验收的装备/机缘/外功图标与终局插画随游戏构建一并发布；未交付图标的物品使用朱砂印章式文字 fallback。
 - 本仓库只发布可运行构建产物与必要公开说明，不公开私有源码、设计文档、原始素材或内部元数据；构建包只含运行所需数据/字节码，不含来源清单或内部记录。
 
