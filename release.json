@@ -7,10 +7,10 @@
     "index.apple-touch-icon.png": "7b8c92da0227caab46b05750824b71b7cc9e21ae255a9b61725fc73c535ce9a3",
     "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
     "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
-    "index.html": "5b14d37edaecd6403d9babb55875d7a93fbd52030540018e067a35601a72ca9c",
+    "index.html": "128b1230cc19c4e7bc7f3bcbd870a983ab2664fd2500f5a4bee2c7c666f7e213",
     "index.icon.png": "c3f76fd22eff647db8810e662b3b7a05f8f3a0bd182b78661392d6b684068407",
     "index.js": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba",
-    "index.pck": "f7aff5d298685b7b03f2679aa976937e1ee620d2ee836cb3ddfa4682ef980315",
+    "index.pck": "1b9d4bfd05a0123aadec8cb96d524bdca9960d45116c06d280ec8cae35ae1567",
     "index.png": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
     "index.wasm": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
   },
@@ -20,13 +20,13 @@
     "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
   },
   "pck": {
-    "bytes": 22149424,
+    "bytes": 22185120,
     "name": "index.pck",
-    "sha256": "f7aff5d298685b7b03f2679aa976937e1ee620d2ee836cb3ddfa4682ef980315"
+    "sha256": "1b9d4bfd05a0123aadec8cb96d524bdca9960d45116c06d280ec8cae35ae1567"
   },
   "product": "武虾，背包江湖",
   "schema": 1,
-  "source_commit": "ba5cff70e0f6cc89461cb22f0042c880b6f3a15c",
-  "source_digest": "33d96dc3fee03b87ec25653ee7233a072318a5b8b59dc122561383d2eb107c5a",
+  "source_commit": "eb7f2671c89ef4b861e7ac2bd737bff2bb1c8daf",
+  "source_digest": "90ba38972b071632db825ba66f9c4557560fcfa4795aed98c941f12226f6b324",
   "source_repo": "linxuhao/wuxia-backpack"
 }
